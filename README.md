@@ -1,16 +1,86 @@
-# React + Vite
+# Notes App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A beautifully designed Notes App built with React featuring CRUD operations, Local Storage persistence, and an ancient manuscript-inspired UI.
 
-Currently, two official plugins are available:
+## Live link:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**https://react-notes-app-seven-beta.vercel.app/**
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Create new notes
+- Edit existing notes
+- Delete notes
+- Automatically saves notes using Local Storage
+- Press Enter to quickly add notes
+- Responsive design for desktop and mobile
+- Component-based React architecture
+- Ancient journal / parchment themed interface
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- JavaScript (ES6)
+- CSS3
+- HTML5
+- Local Storage API
+
+## Project Structure
+
+```
+src/
+│
+├── components/
+│   ├── NoteForm.jsx
+│   ├── NotesList.jsx
+│   └── NoteCard.jsx
+│
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+
+## Preview :
+
+![Project Preview](preview.png)
+
+
+## How to Run
+
+```bash
+npm install
+npm run dev
+```
+
+## Learning Outcomes
+
+This project helped me practice:
+
+- React Components
+- Props
+- useState
+- useEffect
+- CRUD Operations
+- Local Storage
+- Conditional Rendering
+- Event Handling
+- Component Reusability
+- Responsive UI Design
+
+## Future Improvements
+
+- Search notes
+- Filter notes
+- Categories
+- Dark/Light mode
+- Export notes
+- Drag & Drop note ordering
+
+## Author
+
+Reshma Gandeti
+
+## Connect 
+
+https://github.com/Reshma0927
+https://www.linkedin.com/in/gandetireshma0927/
